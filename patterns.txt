@@ -1,0 +1,5 @@
+Hello
+world
+
+foo[0-9]+bar
+aba

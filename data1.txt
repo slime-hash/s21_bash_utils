@@ -1,0 +1,17 @@
+Hello world
+HELLO WORLD
+hello World
+world says hello says
+no matches here
+foo123bar and foo999bar
+fooXbar (should NOT match foo[0-9]+bar)
+abaaba
+ababa
+aba---aba---aba
+numbers: 123 456
+email: test@example.com
+path: /usr/bin/grep
+error: file not found
+tabs:	A	B
+end.
+sgys
